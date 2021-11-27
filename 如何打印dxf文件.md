@@ -7,4 +7,4 @@ https://convertio.co/zh/dxf-jpg/<br>
 https://www.zamzar.com/convert/dxf-to-jpg/<br>
 ，然后导入 myLaser 生成 gcode
 
-dxf 版本比较多，各种转换工具都尝试一下，选最好的效果即可。
+dxf 版本比较多，各种转换工具都尝试一下，选最好的效果
