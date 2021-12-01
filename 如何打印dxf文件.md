@@ -1,4 +1,4 @@
-有两种一下方法：<br>
+这里提供两种备选方法：<br>
 
 1.先用 Inkscape 将 dxf 导出生成 svg 或者 png，svg、png 可以导入 myLaser 生成 gcode<br>
 Inkscape 下载<br>
